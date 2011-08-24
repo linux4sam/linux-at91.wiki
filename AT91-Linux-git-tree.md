@@ -1,6 +1,4 @@
-h1. AT91 Linux git tree
-
-This is a forked repository of "Linus' linux git tree":/mirrors/linux
+This is a forked repository of [["Linus' linux git tree"][/mirrors/linux]]
 
 It will collect Linux mainline developments around Atmel ARM based System On
 Chips: the AT91 product line (aka AT91SAM).
