@@ -7,11 +7,11 @@ This repository is managed by the official AT91 Linux maintainers.
 
 # Branches
 
-* *at91-next*: for next merge window (included in linux-next git tree)
-* *at91-fixes*: collect fixes for the current development phase (based on a -rc
+* **at91-next**: for next merge window (included in linux-next git tree)
+* **at91-fixes**: collect fixes for the current development phase (based on a -rc
 * release)
-* *at91-l2*: for preparing the next merge window
-* *for-linus*: latest pull request sent to Linus Torvalds
-* *for-rmk*: latest pull request sent to Russell King
-* *at91-devel*: for development process (submitted on ml but not accepted yet)
-* *&lt;j|nfe|av&gt;/&lt;feature&gt;*: feature branch from a maintainer
+* **at91-l2**: for preparing the next merge window
+* **for-linus**: latest pull request sent to Linus Torvalds
+* **for-rmk**: latest pull request sent to Russell King
+* **at91-devel**: for development process (submitted on ml but not accepted yet)
+* **&lt;j|nfe|av&gt;/&lt;feature&gt;**: feature branch from a maintainer
