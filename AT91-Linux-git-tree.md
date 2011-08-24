@@ -5,7 +5,7 @@ Chips: the AT91 product line (aka AT91SAM).
 
 This repository is managed by the official AT91 Linux maintainers.
 
-h1. Branches
+# Branches
 
 * *at91-next*: for next merge window (included in linux-next git tree)
 * *at91-fixes*: collect fixes for the current development phase (based on a -rc
