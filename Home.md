@@ -8,4 +8,5 @@ This repository is managed by Atmel Linux Kernel developers.
 
 # Branches
 * **linus2639_5series_1.x**: original **v2.6.39** based support for AT91SAM9x5 family as described in [Linux4SAM AT91SAM9x5 family special page](http://www.at91.com/linux4sam/bin/view/Linux4SAM/SAM9x5Page#Linux_Kernel)
-* **at91-3.4-trunk/***: set of git branches based on **v3.4** that are supporting all AT91 SoC. These branches are containing many enhancement that are being pushed in Linux mainline during the v3.4 - v3.8 time-frame
+* **at91-3.4-trunk/***: set of git branches based on **v3.4** that are supporting all AT91 SoC. These branches are containing many enhancement that are being pushed in Linux mainline during the v3.4 - v3.8 time-frame. Each of them is a feature branch.
+* **at91-3.4-trunk_merge**: collection of all material present in each feature branch.
