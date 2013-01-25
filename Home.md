@@ -7,6 +7,5 @@ It will collect support for the Atmel ARM-based microprocessors: AT91 product li
 This repository is managed by Atmel Linux Kernel developers.
 
 # Branches
-
-* **linus2639_5series_1.x**: 
-* **at91-3.4-trunk/\***: 
+* **linus2639_5series_1.x**: original v2.6.39 based support for AT91SAM9x5 family as described in ["Linux4SAM AT91SAM9x5 family special page"](http://www.at91.com/linux4sam/bin/view/Linux4SAM/SAM9x5Page)
+* **at91-3.4-trunk/***: v3.4 based support for AT91 containing many enhancement that are pushed in Linux mainline during 3.4-3.8 timeframe
