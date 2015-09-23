@@ -8,6 +8,7 @@ This repository is managed by Atmel Linux Kernel developers.
 
 # Branches
 * **master**: pointing to the latest stable branch for AT91 SoCs (currently **linux-3.18-at91**)
+* **linux-4.1-at91**: **v4.1** based branch. Work In Progress.
 * **linux-3.18-at91**: **v3.18** based branch considered as the most complete stable support for AT91 SoCs.
 * **linux-3.10-at91**: **v3.10** based branch.
 * **linux-3.6.9-at91**: old branch, don't use for new developments
