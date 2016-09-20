@@ -7,10 +7,10 @@ It will collect support for the Atmel ARM-based microprocessors: AT91 product li
 This repository is managed by Atmel Linux Kernel developers.
 
 # Branches
-* **master**: pointing to the latest stable branch for AT91 SoCs (currently **linux-4.1-at91**)
-* **linux-4.4-at91**: **v4.4** based branch. Work In Progress.
-* **linux-4.1-at91**: **v4.1** based branch. Considered as the most complete stable support for AT91 SoCs.
-* **linux-3.18-at91**: **v3.18** based branch. Old branch, not recommended for new developments.
+* **master**: pointing to the latest stable branch for AT91 SoCs (currently **linux-4.4-at91**)
+* **linux-4.4-at91**: **v4.4.x** based branch. Stable support for AT91 SoC.
+* **linux-4.1-at91**: **v4.1** based branch. Stable support for AT91 SoCs.
+* **linux-3.18-at91**: old branch, not recommended for new developments.
 * **linux-3.10-at91**: old branch, don't use for new developments.
 * **linux-3.6.9-at91**: legacy branch, for reference only, don't use for new developments.
 * **linux-3.4.9-at91**: legacy branch, for reference only, don't use for new developments.
