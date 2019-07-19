@@ -7,10 +7,10 @@ It will collect support for the Microchip ARM-based microprocessors: AT91 produc
 This repository is managed by Microchip Linux Kernel developers.
 
 # Branches
-* **master**: pointing to the latest stable branch for AT91 SoCs (currently **linux-4.14-at91**)
-* **linux-4.19-at91**: **v4.19.x** based branch. In development.
+* **master**: pointing to the latest stable branch for AT91 SoCs (currently **linux-4.19-at91**)
+* **linux-4.19-at91**: **v4.19.x** based branch. Stable support for AT91 SoC.
 * **linux-4.14-at91**: **v4.14.x** based branch. Stable support for AT91 SoC.
-* **linux-4.9-at91**: **v4.9.x** based branch. Stable support for AT91 SoC.
+* **linux-4.9-at91**: **v4.9.x** based branch. not recommended for new developments.
 * **linux-4.4-at91**: old branch, not recommended for new developments.
 * **linux-4.1-at91**: old branch, not recommended for new developments.
 * **linux-3.18-at91**: legacy branch, for reference only, don't use for new developments.
